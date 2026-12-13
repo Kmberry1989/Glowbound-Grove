@@ -34,7 +34,7 @@ const io = new Server(server, {
   transports: ['websocket', 'polling']
 });
 
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'Public')));
 
 app.get('/health', (_req, res) => {
   res.json({ ok: true, players: players.size, seeds: seeds.size, grovePower });
